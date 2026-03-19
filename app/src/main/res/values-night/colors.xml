@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screenBackground">#0F1117</color>
+    <color name="cardBackground">#1C1F2A</color>
+    <color name="toolbarBackground">#161920</color>
+    <color name="toolbarText">#F9FAFB</color>
+    <color name="bottomNavBackground">#161920</color>
+    <color name="textPrimary">#F9FAFB</color>
+    <color name="textSecondary">#9CA3AF</color>
+    <color name="textHint">#6B7280</color>
+    <color name="dividerColor">#1F2937</color>
+    <color name="colorPrimaryLight">#1E1B4B</color>
+    <color name="splashBackground">#4F46E5</color>
+    <color name="splashText">#FFFFFF</color>
+    <color name="splashTagline">#C7D2FE</color>
+</resources>

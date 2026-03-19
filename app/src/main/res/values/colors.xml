@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Primary -->
+    <color name="colorPrimary">#4F46E5</color>
+    <color name="colorPrimaryDark">#3730A3</color>
+    <color name="colorPrimaryLight">#EEF2FF</color>
+    <color name="colorAccent">#F59E0B</color>
+    <color name="colorSuccess">#10B981</color>
+
+    <!-- Light Mode UI -->
+    <color name="screenBackground">#F8F9FF</color>
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="toolbarBackground">#FFFFFF</color>
+    <color name="toolbarText">#111827</color>
+    <color name="bottomNavBackground">#FFFFFF</color>
+    <color name="textPrimary">#111827</color>
+    <color name="textSecondary">#6B7280</color>
+    <color name="textHint">#9CA3AF</color>
+    <color name="dividerColor">#F3F4F6</color>
+
+    <!-- Bottom Nav -->
+    <color name="bottomNavSelected">#4F46E5</color>
+    <color name="bottomNavUnselected">#9CA3AF</color>
+
+    <!-- Splash -->
+    <color name="splashBackground">#4F46E5</color>
+    <color name="splashText">#FFFFFF</color>
+    <color name="splashTagline">#C7D2FE</color>
+
+    <!-- Product Colors -->
+    <color name="product_retainful">#EF4444</color>
+    <color name="product_flycart">#F97316</color>
+    <color name="product_upsellwp">#8B5CF6</color>
+    <color name="product_wployalty">#06B6D4</color>
+    <color name="product_yuko">#10B981</color>
+    <color name="product_spark">#F59E0B</color>
+
+    <!-- Project Colors -->
+    <color name="project_wp">#21759B</color>
+    <color name="project_chrome1">#4F46E5</color>
+    <color name="project_chrome2">#10B981</color>
+    <color name="project_chrome3">#F59E0B</color>
+
+    <!-- Skill Chip Colors -->
+    <color name="chip_design">#EC4899</color>
+    <color name="chip_ux">#8B5CF6</color>
+    <color name="chip_dev">#4F46E5</color>
+    <color name="chip_strategy">#F59E0B</color>
+    <color name="chip_tools">#10B981</color>
+</resources>

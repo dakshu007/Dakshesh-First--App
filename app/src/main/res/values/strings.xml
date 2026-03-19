@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DAKSHESH</string>
+    <string name="home">Home</string>
+    <string name="work">Work</string>
+    <string name="projects">Projects</string>
+    <string name="skills">Skills</string>
+    <string name="toggle_theme">Toggle Theme</string>
+    <string name="visit_website">Visit Website</string>
+    <string name="view_on_chrome_store">View on Chrome Store</string>
+    <string name="view_on_wp">View on WordPress</string>
+</resources>
